@@ -1,0 +1,1 @@
+1. Install [[bower|http://bower.io/]] by running the following command `npm install -g bower`
